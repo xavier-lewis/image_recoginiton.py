@@ -42,7 +42,7 @@ def main():
 
         prompt = (
             "Reply with EXACTLY ONE short sentence (<= 15 words) "
-            "describing the main visible objects. Do not read text."
+            "describe the clothing item. Do read text."
         )
 
         resp = client.responses.create(

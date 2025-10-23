@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# to run this code "python3 ultrasonic_buzzer.py" supposedly 
 
 import RPi.GPIO as GPIO
 import time
